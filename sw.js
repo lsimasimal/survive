@@ -1,6 +1,6 @@
 // Saves every file on the first visit so the game also runs offline.
-// When you update the game, change the version below (nokoru-v8, v3, ...).
-const CACHE = "nokoru-v8";
+// When you update the game, change the version below (nokoru-v10, v3, ...).
+const CACHE = "nokoru-v15";
 const FILES = ["./", "index.html", "manifest.json", "icon-180.png", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
